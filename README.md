@@ -1,81 +1,20 @@
-# Todo App
+# Task Manager — Python OOP Exercise
 
-A task management application built with Python OOP for creating and tracking tasks with priority levels.
+A proposed beginner exercise for modeling tasks, status, priority, and simple summaries.
 
-## Features
+> **Implementation status:** the tracked `todo.py` file is empty. Task creation, completion, filtering, statistics, and the interactive menu are not implemented. This repository is not currently runnable.
 
-- ✓ Create and delete tasks
-- ✓ Mark tasks as completed or incomplete
-- ✓ Set priority levels (high, normal, low)
-- ✓ View pending and completed tasks
-- ✓ Filter tasks by priority
-- ✓ View task statistics
-- ✓ Interactive menu interface
+## Intended learning goals
 
-## Requirements
+- Model tasks and a task manager with Python classes.
+- Filter tasks by status and priority.
+- Calculate basic completion statistics.
+- Test state changes and invalid priority values.
 
-- Python 3.8+
+## Run and test
 
-## Installation
+There is currently no implementation to run and no test suite.
 
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/todo-app.git
-cd todo-app
+## Suggested next steps
 
-# Run the program
-python todo.py
-```
-
-## Usage
-
-```bash
-python todo.py
-```
-
-Use the interactive menu to manage your tasks.
-
-## Project Structure
-
-```
-todo-app/
-├── todo.py
-├── README.md
-└── .gitignore
-```
-
-## Example
-
-```
-1. Add new task
-2. Show all tasks
-3. Show pending tasks
-4. Show completed tasks
-5. Mark task as completed
-6. Mark task as incomplete
-7. Show high priority tasks
-8. Delete task
-9. Show statistics
-10. Exit
-
-Choose (1-10): 1
-Task title: Learn Python OOP
-Priority (high/normal/low): high
-Task added: Learn Python OOP
-
-Choose (1-10): 9
-
-Statistics:
-   Total tasks: 1
-   Completed: 0
-   Pending: 1
-   Completion rate: 0.0%
-```
-
-## License
-
-MIT License
-
-## Author
-
-Your Name
+Start with a small in-memory implementation and a focused test suite. Add file or database persistence only if the learning goals require it.
